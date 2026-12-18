@@ -32,4 +32,12 @@ out/
 target/
 *.class
 
-# ---- 覆盖率 / 缓存 ----<arg_value>
+# ---- 覆盖率 / 缓存 ----
+.coverage
+coverage/
+.cache/
+.pytest_cache/
+htmlcov/
+
+# ---- 码道工具内部目录 ----
+.security/<arg_value>
