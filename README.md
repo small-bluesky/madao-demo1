@@ -10,7 +10,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/lantianyi/madao-demo1.git
+git clone https://github.com/small-bluesky/madao-demo1.git
 ```
 
 ## 目录结构（待补充）
