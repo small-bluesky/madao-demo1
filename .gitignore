@@ -1,0 +1,35 @@
+# ---- 操作系统 ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---- 编辑器 / IDE ----
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---- 环境与密钥（切勿提交）----
+.env
+.env.*
+*.pem
+*.key
+
+# ---- 日志 ----
+*.log
+logs/
+
+# ---- 依赖目录 ----
+node_modules/
+__pycache__/
+.venv/
+venv/
+
+# ---- 构建产物 ----
+dist/
+build/
+out/
+target/
+*.class
+
+# ---- 覆盖率 / 缓存 ----<arg_value>
