@@ -40,4 +40,4 @@ coverage/
 htmlcov/
 
 # ---- 码道工具内部目录 ----
-.security/<arg_value>
+.security/
